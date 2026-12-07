@@ -78,6 +78,16 @@
     - icon: git
       tooltip: "أخرى"
 
+- title: Rclone Helm
+  description: مكتبة لنشر وإدارة أداة النسخ المؤتمت (rcloen) لكوبرنتيس.
+  link: https://artifacthub.io/packages/helm/rclone/rclone
+  repo_link: https://github.com/abarrak/rclone-helm/tree/main
+  technology_stack:
+    - icon: go
+      tooltip: "اللغة البرمجية: هيلم"
+    - icon: github_badge
+      tooltip: "الترابط والبناء: قيت هب آكشنز"
+
 - title: ملحقات لـ(OpenCV)
   description: ملحقات ودوال برمجية لمكتبة معالجة وتحليل الصور الرقمية (OpenCV).
   link: https://github.com/abarrak/opencv-helpers
@@ -134,14 +144,3 @@
       tooltip: "اللغة البرمجية: روبي"
     - icon: travis
       tooltip: "الترابط والبناء: ترافيس"
-
-- title: Rclone Helm
-  description: مكتبة لنشر وإدارة أداة النسخ المؤتمت (rcloen) لكوبرنتيس.
-  link: https://artifacthub.io/packages/helm/rclone/rclone
-  repo_link: https://github.com/abarrak/rclone-helm/tree/main
-  technology_stack:
-    - icon: go
-      tooltip: "اللغة البرمجية: هيلم"
-    - icon: github_badge
-      tooltip: "الترابط والبناء: قيت هب آكشنز"
-

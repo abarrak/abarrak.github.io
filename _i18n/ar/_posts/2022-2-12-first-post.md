@@ -8,7 +8,7 @@ permalink: orientation
 
 <img src="{{ site.baseurl_root }}/public/images/writing.jpg" class="post-image resize-sm center-image" alt="writing" />
 
-عزيزي القاىء، ستجد في القسم الأساسي الإنجليزي الكتابات المنشورة في مجالات تقنية وعامة.
+عزيزي القارىء، ستجد في القسم الأساسي الإنجليزي الكتابات المنشورة في مجالات تقنية وعامة.
 * [المدوّنة](/)
 * [التصنيفات](/tags).
 
